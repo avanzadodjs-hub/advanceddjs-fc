@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AdvancedDJs — Donde la música y el estilo se encuentran</title>
+<meta name="description" content="AdvancedDJs: Electro, Dance, Pop. Iluminación profesional y sonido YAMAHA. Contacto por WhatsApp, Email e Instagram.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{{
+  --bg1:#0b1020;
+  --bg2:#0f1724;
+  --card: rgba(255,255,255,0.04);
+  --glass: rgba(255,255,255,0.03);
+  --muted: #9aa4b2;
+  --accent: #00d1ff;
+  --radius: 14px;
+}}
+*{{box-sizing:border-box}}
+html,body{{height:100%}}
+body{{margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#e6eef6;background: linear-gradient(120deg,var(--bg1), var(--bg2));}}
+.hero-bg{{position:fixed; inset:0; z-index:-1; opacity:0.25; background: radial-gradient(ellipse at 10% 20%, rgba(0,160,255,0.08), transparent 15%), radial-gradient(ellipse at 90% 80%, rgba(200,90,255,0.06), transparent 12%); pointer-events:none;}}
+.container{{width:min(1100px,94%); margin:0 auto;}}
+.hero{{min-height:78vh; display:flex; align-items:center; justify-content:center; padding:56px 0; text-align:center;}}
+.hero-card{{width:100%; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:24px; padding:36px; box-shadow: 0 10px 30px rgba(2,6,23,0.6); backdrop-filter: blur(6px) saturate(120%);}}
+.brand{{display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:6px}}
+.brand-badge{{width:48px; height:48px; border-radius:10px; display:grid; place-items:center; background:linear-gradient(135deg,#0066ff,#00d1ff); box-shadow:0 6px 20px rgba(0,209,255,0.12);}}
+.title{{font-size:clamp(34px,6vw,64px); font-weight:800; margin:8px 0 6px; color:#ffffff; letter-spacing:-0.01em; opacity:0; transform:translateY(-12px); transition:all .7s ease;}}
+.tagline{{color:var(--muted); font-size:clamp(14px,2.2vw,18px); margin-bottom:18px; opacity:0; transform:translateY(12px); transition:all .7s ease .2s;}}
+.dj-row{{display:grid; grid-template-columns:1fr; gap:14px; margin-top:20px;}}
+@media(min-width:800px){{ .dj-row{{grid-template-columns:1fr 1fr}} }}
+.dj-card{{background:var(--glass); padding:18px; border-radius:12px; border:1px solid rgba(255,255,255,0.03); text-align:center;}}
+.dj-card h3{{margin:0; font-size:18px; color:#fff}}
+.dj-genres{{margin-top:8px; color:var(--muted); font-weight:600;}}
+.genre{{font-weight:700; background:linear-gradient(90deg,#ff6b6b,#ffb56b,#4dd2ff,#9effc8,#b28bff); -webkit-background-clip:text; -webkit-text-fill-color:transparent;}}
+section{{padding:48px 0}}
+.section-card{{background:var(--card); border-radius:14px; padding:26px; box-shadow: 0 8px 24px rgba(2,6,23,0.55);}}
+.section-title{{font-size:22px; margin:0 0 10px; color:#fff;}}
+.lead{{color:var(--muted); line-height:1.6; max-width:900px; margin:8px auto;}}
+.player{{display:flex; flex-direction:column; align-items:center; gap:12px}}
+audio{{width:min(720px,100%); height:44px; border-radius:10px; background:transparent}}
+.btn-row{{display:grid; grid-template-columns:1fr; gap:12px; margin-top:12px}}
+@media(min-width:640px){{ .btn-row{{grid-template-columns:1fr 1fr}} }}
+.btn{{display:inline-flex; align-items:center; gap:10px; justify-content:center; padding:14px 18px; border-radius:12px; color:#fff; text-decoration:none; font-weight:700; box-shadow:0 8px 26px rgba(2,6,23,0.6);}}
+.btn:hover{{transform:translateY(-4px)}}
+.btn.whatsapp{{background:linear-gradient(45deg,#06c167,#22e07a)}}
+.btn.email{{background:linear-gradient(45deg,#f44336,#e53935)}}
+.btn.ig{{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}}
+.reveal{{opacity:0; transform:translateY(18px); transition: all .6s ease}}
+.reveal.show{{opacity:1; transform:none}}
+footer{{padding:28px 0; text-align:center; color:var(--muted)}}
+@media (prefers-reduced-motion: reduce){{ *{{transition:none!important; animation:none!important}} }}
+</style>
+</head>
+<body>
+  <div class="hero-bg" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card reveal">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12c3.5 0 3.5-6 7-6s3.5 12 7 12 3.5-6 7-6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div style="font-weight:700; color:#eaf6ff">AdvancedDJs</div>
+        </div>
+        <h1 class="title">AdvancedDJs</h1>
+        <p class="tagline">“Donde la música y el estilo se encuentran”</p>
+        <div class="dj-row">
+          <div class="dj-card">
+            <h3>Cristian Páez DJ</h3>
+            <p class="dj-genres"><span class="genre">Progressive House</span> • <span class="genre">Melodic House</span> • <span class="genre">Techno</span></p>
+          </div>
+          <div class="dj-card">
+            <h3>Víctor Fernández DJ</h3>
+            <p class="dj-genres"><span class="genre">Indie Dance</span> • <span class="genre">Trance</span> • <span class="genre">House</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="presentacion">
+      <div class="container">
+        <div class="section-card reveal">
+          <h2 class="section-title">Presentación</h2>
+          <p class="lead">“Soy DJ apasionado por crear experiencias únicas donde la música y el estilo se encuentran. Mi especialidad son los géneros <strong>Electro</strong>, <strong>Dance</strong> y <strong>Pop</strong>, que hacen vibrar cada fiesta y evento con la mejor energía.”</p>
+          <p class="lead">“Además, contamos con <strong>iluminación profesional</strong> con cabezales móviles y luces LED, junto a un sistema de sonido de alta calidad <strong>YAMAHA</strong>, garantizando un show completo, moderno y de alto nivel.”</p>
+          <p class="lead">“También realizamos <strong>eventos con música popular y ritmos latinos</strong> de diferentes géneros, ideales para ocasiones especiales, creando una experiencia única y emocionante para todos los invitados.”</p>
+        </div>
+      </div>
+    </section>
+    <section id="musica">
+      <div class="container">
+        <div class="section-card reveal">
+          <h2 class="section-title">Sección Multimedia</h2>
+          <div class="player reveal">
+            <audio id="player" controls>
+              <source src="track1.mp3" type="audio/mp3">
+              Tu navegador no soporta el reproductor de audio.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacto">
+      <div class="container">
+        <div class="section-card reveal">
+          <h2 class="section-title">Contacto</h2>
+          <div class="btn-row">
+            <a class="btn whatsapp" href="https://wa.me/543584820903" target="_blank" rel="noopener">WhatsApp Cristian — +54 358 4820903</a>
+            <a class="btn whatsapp" href="https://wa.me/543584871451" target="_blank" rel="noopener">WhatsApp Victor — +54 358 4871451</a>
+            <a class="btn email" href="mailto:avanzadodjs@gmail.com">Email — avanzadodjs@gmail.com</a>
+            <a class="btn ig" href="https://instagram.com/advanceddjs" target="_blank" rel="noopener">Instagram — @advanceddjs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">© {YEAR} AdvancedDJs · Electro • Dance • Pop</div>
+  </footer>
+<script>
+document.body.innerHTML = document.body.innerHTML.replace('{YEAR}', new Date().getFullYear());
+const io = new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}})},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+window.addEventListener('DOMContentLoaded', ()=>{document.querySelector('.title').style.opacity = 1;document.querySelector('.title').style.transform = 'translateY(0)';document.querySelector('.tagline').style.opacity = 1;document.querySelector('.tagline').style.transform = 'translateY(0)';});
+</script>
+</body>
+</html>
